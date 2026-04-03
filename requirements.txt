@@ -1,0 +1,5 @@
+python-binance==1.0.19
+click==8.1.7
+rich==13.7.1
+python-dotenv==1.0.1
+questionary==2.0.1

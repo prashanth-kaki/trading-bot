@@ -1,0 +1,16 @@
+2026-04-03 13:03:23,014 - cli - INFO - Order submission cancelled by user.
+2026-04-03 13:06:28,377 - bot.client - INFO - Initializing Binance Futures Testnet client.
+2026-04-03 13:06:28,927 - bot.orders - INFO - Attempting to place BUY MARKET order for 0.001 BTCUSDT.
+2026-04-03 13:06:29,312 - bot.orders - ERROR - Binance API Exception: 400 - Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-04-03 13:28:17,425 - bot.client - INFO - Initializing Binance Futures Testnet client.
+2026-04-03 13:28:18,109 - bot.orders - INFO - Attempting to place BUY MARKET order for 0.002 BTCUSDT.
+2026-04-03 13:28:18,615 - bot.orders - INFO - Order placed successfully. Order ID: 13020024140
+2026-04-03 13:42:28,683 - bot.client - INFO - Initializing Binance Futures Testnet client.
+2026-04-03 13:42:29,324 - bot.orders - INFO - Attempting to place BUY LIMIT order for 0.002 BTCUSDT.
+2026-04-03 13:42:29,838 - bot.orders - ERROR - Binance API Exception: 400 - Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-04-03 13:43:01,270 - bot.client - INFO - Initializing Binance Futures Testnet client.
+2026-04-03 13:43:01,788 - bot.orders - INFO - Attempting to place BUY LIMIT order for 0.003 BTCUSDT.
+2026-04-03 13:43:02,098 - bot.orders - INFO - Order placed successfully. Order ID: 13020032273
+2026-04-03 13:48:09,758 - bot.client - INFO - Initializing Binance Futures Testnet client.
+2026-04-03 13:48:10,389 - bot.orders - INFO - Attempting to place BUY LIMIT order for 0.001 BTCUSDT.
+2026-04-03 13:48:10,890 - bot.orders - ERROR - Binance API Exception: 400 - Order's notional must be no smaller than 100 (unless you choose reduce only).
